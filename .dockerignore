@@ -1,0 +1,21 @@
+# Environments and secrets
+.env
+.env.*
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git and editor files
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Local data / logs / docs (adjust to your project)
+*.log
+README.md
